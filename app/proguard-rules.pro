@@ -1,0 +1,2 @@
+-keep class com.notmefy.music.** { *; }
+-dontwarn okhttp3.**
